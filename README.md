@@ -100,3 +100,9 @@ Facebook: https://www.facebook.com/eliezer.tavares.autor/
 YouTube: https://www.youtube.com/@eliezertavaresdeoliveira
 Instagram: https://www.instagram.com/eliezertavaresdeoliveira
 Sponsor my work: https://github.com/sponsors/eliezer-tavares
+
+## Patrocínio / Sponsorship
+
+Se este trabalho te ajudou, considere apoiar: GitHub Sponsors https://github.com/sponsors/eliezer-tavares ou Pix pix@eliezertavaresdeoliveira.com.
+
+If this work helped you, consider supporting it: GitHub Sponsors https://github.com/sponsors/eliezer-tavares or Pix pix@eliezertavaresdeoliveira.com.
